@@ -25,7 +25,7 @@ blender-bpy-scripts/
 
 ## Scripts
 
-### 🧹 cleanup
+###  ๋࣭ ⭑🗑๋࣭  cleanup
 
 | Arquivo | Descrição |
 |---|---|
@@ -33,7 +33,7 @@ blender-bpy-scripts/
 | `purge_overlapping_objects.py` | Remove objetos MESH com mesmo mesh-data e mesma localização (sobrepostos) |
 | `purge_empty_meshes.py` | Remove objetos MESH sem polígonos (`len(polygons) == 0`) |
 
-### ✏️ model_manipulation
+### ✎෴ model_manipulation
 
 | Arquivo | Descrição |
 |---|---|
@@ -41,7 +41,7 @@ blender-bpy-scripts/
 | `batch_rename.py` | Substitui substring em nomes de objetos em massa (ex: `port_anchor_` → `port-anchor-`) |
 | `normalize_plain_axes_size.py` | Define `empty_display_size = 0.1` em todos os empties do tipo PLAIN_AXES |
 
-### 📁 scene_organization
+### 🗀 scene_organization
 
 | Arquivo | Descrição |
 |---|---|
